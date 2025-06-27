@@ -1,1 +1,1 @@
-Welcome to the tranning wiki!
+Welcome to this tranning wiki pedia
