@@ -1,0 +1,1 @@
+This is the footer of the sample wiki on github
